@@ -90,6 +90,42 @@ and the cheapest change that fixes it — before the first layer.
 
 ---
 
+## Proof, not promises
+
+<div align="center">
+
+| | before | after |
+|---|:--:|:--:|
+| **Min wall** | 0.600 mm | **0.800 mm** |
+| **Shell** | open · 2 non-manifold edges | **sealed · 0 boundary edges** |
+| **Volume** | withheld (open shell) | **689,323 mm³** |
+| **Verdict** | NOT PRINT-READY | **No blocking geometry issue found** |
+
+<sub>Same part, same camera, one click. Numbers are what the app measured, not a promise.</sub>
+
+</div>
+
+## The report is an argument, not a wall of text
+
+```
+BLOCKED   QUICK CHECK · GATE
+
+Why this result
+· Mesh is not watertight (13 boundary edges)      −30 pts
+· 4 hole(s) in the shell                          −32 pts
+· Inconsistent normals on 21% of faces            −15 pts
+  gate score — a hard-block check, not a rating      0/100
+
+CHANGES SINCE UPLOAD
+· Min wall      0.20 → 0.90 mm (+0.70)
+· Shell         open → sealed
+```
+
+Every line can be argued with — because every line shows its measurement.
+
+
+---
+
 ## One model, four moves
 
 Most tools stop at *"something is wrong."* 3DP Agent closes the loop.
@@ -134,6 +170,40 @@ into one weighted verdict — with the disagreements kept visible.
 | **ANALYZE** | STL · STEP · 3MF | Printability, geometry, causality, report, change history |
 | **CAD** | Natural-language intent | Parametric model → STEP / STL / 3MF |
 | **MESH** | Text or mesh files | Generate, repair, decimate, orient, place on plate |
+
+
+## How it works
+
+```mermaid
+flowchart LR
+  U[STL / STEP / 3MF] --> P[Analysis pipeline]
+  P --> G[Geometry]
+  P --> W[Wall + overhang]
+  P --> F[Failure prediction]
+  G --> C[Agent consensus]
+  W --> C
+  F --> C
+  C --> V[Verdict + measured reasons]
+  V --> X[Fix: repair / thicken / orient]
+  X --> M[Re-measure]
+  M --> H[Version history + change report]
+```
+
+## FAQ
+
+**Which files can I check?** STL, STEP and 3MF in ANALYZE; CAD builds parametric
+models from natural language; MESH generates and repairs meshes from text or files.
+
+**Is the score a guess?** No. The gate is a hard-block check with listed
+arithmetic, wall numbers come from ray-cast sampling, and causality is shown as
+a band with markers — never a fabricated percentage.
+
+**What if a fix makes things worse?** It is discarded, recorded with its
+measured value, and your original is kept. A change only counts when a second
+analysis proves it improved something.
+
+**Do I need to install anything?** No — the [live app](https://3dp-agent.vercel.app)
+runs in your browser. Start free; credit packs and Pro are there when you need more.
 
 ## Who it is for
 
