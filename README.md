@@ -11,7 +11,7 @@ and the cheapest change that fixes it — before the first layer.
 
 <br />
 
-[**▶ Try the live app**](https://3dp-agent.vercel.app)
+[**▶ Try the live app**](https://3dp-agent.vercel.app) &nbsp;·&nbsp; [**🎬 Watch the showcase film**](media/showcase.mp4)
 
 <br />
 
@@ -19,17 +19,74 @@ and the cheapest change that fixes it — before the first layer.
 ![React](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-r184-000000?logo=three.js&logoColor=white)
 
+<br />
+
+<img src="media/hero-zoom.gif" width="880" alt="3DP Agent — zooming from the model into the verdict panel: NOT PRINT-READY, with every measured reason" />
+
+<br />
+
+<sub>The verdict, up close: not a score — the measured reasons, in millimetres and face counts.</sub>
+
 </div>
 
 <br />
 
-<!-- TODO(Zoe): drop screenshots / tour media into this repo under media/ and uncomment.
+---
+
+## See it work
+
 <div align="center">
-  <img src="media/film.webp" width="880" alt="3DP Agent — verdict and detail" />
-  <br />
-  <sub>Drop → analyse → fix → prove. The loop closes only when a second measurement agrees.</sub>
+
+<img src="media/flow.gif" width="880" alt="3DP Agent flow — wall-thickness heatmap analysis, then the four-agent floor reviewing the same model" />
+
+<br />
+
+<sub>Analyse → the agent floor reviews the same model from four sides.</sub>
+
+<br />
+<br />
+
+<a href="media/showcase.mp4"><img src="media/film.webp" width="880" alt="3DP Agent showcase film preview — click for the full 1080p film" /></a>
+
+<br />
+
+<sub>▶ Click for the full showcase film (1080p, 16s).</sub>
+
 </div>
--->
+
+---
+
+## The value, in four frames
+
+<div align="center">
+<img src="media/screenshot-verdict.jpg" width="880" alt="Verdict view — wall-thickness heatmap on the model beside a NOT PRINT-READY gate" />
+</div>
+
+**The verdict comes first.** A hard-block gate — `BLOCKED` / `REVIEW` / `PASS` — beside the wall-thickness heatmap, so you know whether to print before you spend filament finding out.
+
+<br />
+
+<div align="center">
+<img src="media/screenshot-report.jpg" width="880" alt="Report close-up — min wall, overhang face count, open shell, each with its measured value and fix" />
+</div>
+
+**Every claim carries its measurement.** Min wall, overhang faces, open shell — each deduction shows the measured value and the cheapest fix, not a mysterious score.
+
+<br />
+
+<div align="center">
+<img src="media/screenshot-geometry.jpg" width="880" alt="Geometry view — neutral clay model with orientation check and version history" />
+</div>
+
+**Fixes are measured, not promised.** Close the shell, thicken the walls, compare orientations — then re-measure. A change only counts when a second analysis proves it improved something.
+
+<br />
+
+<div align="center">
+<img src="media/screenshot-agents.jpg" width="880" alt="The agent floor — four specialist agents reviewing one model, disagreements kept visible" />
+</div>
+
+**A team, not a single opinion.** Four specialists review the same model independently, then reconcile into one weighted verdict — with the disagreements kept visible.
 
 ---
 
