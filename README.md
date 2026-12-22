@@ -29,7 +29,7 @@
 <br />
 <br />
 
-<img src="media/hero-zoom.webp" width="1000" alt="3DP Agent hero — drop a model, then the measured verdict: 0.500 mm wall, FIX BEFORE PRINT" />
+<img src="media/hero-zoom.webp" width="1000" alt="3DP Agent hero — drop a model: STL, OBJ or 3MF, analysed in this browser" />
 
 <br />
 
