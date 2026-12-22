@@ -58,6 +58,12 @@ Hard gates are deterministic — geometry math, not a model's opinion. The agent
 
 ## The Office
 
+<div align="center">
+<img src="media/office.png" width="1000" alt="The Office — five agents on the live floor: geometry, printability, failure, optimization, and the coordinator" />
+</div>
+
+<br />
+
 Five agents work the floor — geometry, printability, failure, optimization, and a coordinator who reconciles them and abstains on conflict.
 
 Walk in, first person. Upload a real STL at the printer and the same verdict engine answers, live. Press E to talk, brew, or raid the fridge.
