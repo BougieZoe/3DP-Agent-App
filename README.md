@@ -13,7 +13,7 @@
 
 [![Try the live app](https://img.shields.io/badge/TRY_THE_LIVE_APP-%E2%86%92-66ccff?style=for-the-badge&labelColor=04070a)](https://3dp-agent.vercel.app)
 &nbsp;
-[![Watch the showcase film](https://img.shields.io/badge/WATCH_THE_FILM-%E2%96%B6_36s-04070a?style=for-the-badge&labelColor=66ccff)](media/showcase.mp4)
+[![Watch the showcase film](https://img.shields.io/badge/WATCH_THE_FILM-%E2%96%B6_23s-04070a?style=for-the-badge&labelColor=66ccff)](media/showcase.mp4)
 
 <br />
 
@@ -71,7 +71,7 @@ One model. Analysed, reviewed from four sides, fixed, and re-measured.
 
 <div align="center">
 
-<img src="media/flow.webp" width="1000" alt="3DP Agent flow — wall-thickness heatmap analysis, then the four-agent floor reviewing the same model" />
+<img src="media/flow.webp" width="1000" alt="3DP Agent flow — the verdict catches a 0.50 mm wall, five agents reach consensus, then the live Office floor" />
 
 <br />
 
@@ -80,7 +80,7 @@ One model. Analysed, reviewed from four sides, fixed, and re-measured.
 <br />
 <br />
 
-<a href="media/showcase.mp4"><img src="media/film.webp" width="760" alt="3DP Agent showcase film preview — click to watch the full 1080p film" /></a>
+<a href="media/showcase.mp4"><img src="media/film.webp" width="1000" alt="3DP Agent showcase film preview — click to watch the full 23-second 1080p film" /></a>
 
 <br />
 
