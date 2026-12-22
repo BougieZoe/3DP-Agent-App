@@ -13,7 +13,7 @@
 
 [![Try the live app](https://img.shields.io/badge/TRY_THE_LIVE_APP-%E2%86%92-66ccff?style=for-the-badge&labelColor=04070a)](https://3dp-agent.vercel.app)
 &nbsp;
-[![Watch the showcase film](https://img.shields.io/badge/WATCH_THE_FILM-%E2%96%B6_23s-04070a?style=for-the-badge&labelColor=66ccff)](media/showcase.mp4)
+[![Watch the showcase film](https://img.shields.io/badge/WATCH_THE_FILM-%E2%96%B6_36s-04070a?style=for-the-badge&labelColor=66ccff)](media/showcase.mp4)
 
 <br />
 
@@ -29,7 +29,7 @@
 <br />
 <br />
 
-<img src="media/hero-zoom.webp" width="1000" alt="3DP Agent hero — drop a model: STL, OBJ or 3MF, analysed in this browser" />
+<img src="media/hero-zoom.webp" width="1000" alt="3DP Agent hero — zooming from the model into the verdict panel: NOT PRINT-READY, with every measured reason listed" />
 
 <br />
 
@@ -65,26 +65,26 @@
 
 ## See it work
 
-One model. Analysed, reviewed from five sides, fixed, and re-measured.
+One model. Analysed, reviewed from four sides, fixed, and re-measured.
 
 <br />
 
 <div align="center">
 
-<img src="media/flow.webp" width="1000" alt="The live 3DP Agent Office — all five agents on the floor" />
+<img src="media/flow.webp" width="1000" alt="3DP Agent flow — wall-thickness heatmap analysis, then the four-agent floor reviewing the same model" />
 
 <br />
 
-<sub>The live Office — five agents on the floor.</sub>
+<sub>Analyse → the agent floor reviews the same model from four sides.</sub>
 
 <br />
 <br />
 
-<a href="media/showcase.mp4"><img src="media/film-v11.webp" width="1000" alt="3DP Agent showcase film preview — click to watch the full 23-second 1080p film" /></a>
+<a href="media/showcase.mp4"><img src="media/film.webp" width="760" alt="3DP Agent showcase film preview — click to watch the full 1080p film" /></a>
 
 <br />
 
-<sub>▶ Click for the full showcase film (1080p, 23s).</sub>
+<sub>▶ Click for the full showcase film (1080p, 36s).</sub>
 
 </div>
 
@@ -112,10 +112,10 @@ A hard-block gate — `BLOCKED` / `REVIEW` / `PASS` — beside the model, with m
 
 ### 02 · A team, not a single opinion
 
-Four specialist agents and a coordinator — five in total — review the same model independently, then reconcile into one weighted verdict — disagreements kept visible, never averaged away.
+Four specialist agents review the same model independently, then reconcile into one weighted verdict — disagreements kept visible, never averaged away.
 
 </td>
-<td width="62%"><img src="media/office.png" width="100%" alt="The current 3DP Agent Office — all five agents on the floor" /></td>
+<td width="62%"><img src="media/screenshot-agents.png" width="100%" alt="The agent floor — four specialist agents reviewing one model" /></td>
 </tr>
 </table>
 
@@ -146,8 +146,6 @@ Four specialist agents and a coordinator — five in total — review the same m
 <br />
 
 ### The report is an argument, not a wall of text
-
-Example report:
 
 ```
 BLOCKED   QUICK CHECK · GATE
@@ -245,7 +243,8 @@ guarantees a wall gain:
 | 5,096 | 1.6 s | wall 0.490 → 0.800 mm, bbox +0.300 mm (= 2δ) |
 | 20,376 | 5.9 s | bbox +0.300 mm |
 
-Both invariants are checked by an automated verification script.
+Both invariants are checked by `scripts/verify-bridge-thicken.py`; the design and
+the HTTP contract live in docs/bridge-thicken.md.
 
 **Bridge endpoints** (dev, proxied to `:3001`):
 
@@ -261,7 +260,7 @@ Both invariants are checked by an automated verification script.
 **Stack.** React 19 · TypeScript (strict) · Vite 7 · Three.js 0.184 · React Three
 Fiber · Tailwind 4 · Web Workers · Electron · manifold-3d · PrusaSlicer / OrcaSlicer.
 
-**Verification.** `tsc --noEmit`, the automated test suite, and a production
+**Verification.** `tsc --noEmit`, 884 tests across 117 files, and a production
 build — enforced by CI on every push.
 
 <br />
@@ -270,7 +269,6 @@ build — enforced by CI on every push.
 
 ## Run locally
 
-The source repository is private; these steps are for collaborators with access.
 Two processes: the web app, and the API/bridge server.
 
 ```bash
@@ -328,7 +326,7 @@ This project is proprietary software. **3DP Agent™** and its original source c
 UI design, documentation, assets, prompts, workflows, and 3D-processing logic are
 owned by Zoe. All rights reserved. No copying, redistribution, modification, or
 derivative works without prior written permission. Third-party libraries remain
-subject to their respective licenses.
+subject to their respective licenses — see COPYRIGHT.md.
 
 <br />
 
