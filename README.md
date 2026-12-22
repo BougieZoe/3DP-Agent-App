@@ -115,7 +115,7 @@ A hard-block gate — `BLOCKED` / `REVIEW` / `PASS` — beside the model, with m
 Four specialist agents review the same model independently, then reconcile into one weighted verdict — disagreements kept visible, never averaged away.
 
 </td>
-<td width="62%"><img src="media/screenshot-agents.png" width="100%" alt="The agent floor — four specialist agents reviewing one model" /></td>
+<td width="62%"><img src="media/office.png" width="100%" alt="The agent floor — four specialist agents reviewing one model" /></td>
 </tr>
 </table>
 
