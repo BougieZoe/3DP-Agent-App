@@ -36,6 +36,14 @@
 
 **Failures are kept.** Blocked parts go to the failure museum with the reason and the fix, so the same mistake is never paid for twice.
 
+| Measured | Gate | Verdict |
+|---|---|---|
+| Min wall **0.500 mm** | 0.8 mm hard gate | `BLOCKED` — thicken the wall, then re-measure |
+| Min wall above gate, shell sealed | — | `PASS` |
+| Evidence too thin to call | — | Abstains, and says why |
+
+Hard gates are deterministic — geometry math, not a model's opinion. The agents explain; the measurements decide.
+
 <br />
 
 <div align="center">
@@ -54,7 +62,9 @@ Five agents work the floor — geometry, printability, failure, optimization, an
 
 Walk in, first person. Upload a real STL at the printer and the same verdict engine answers, live. Press E to talk, brew, or raid the fridge.
 
-Their brains are yours to choose: a local open model on your own machine (free, offline), or your own AI key. Answers always say which brain spoke.
+Their brains are yours to choose: a local open model on your own machine via Ollama / LM Studio / llama.cpp (free, offline, auto-detected), or your own AI key. Specialists run local-first; answers always say which brain spoke. If no brain is connected, they say so — no canned replies.
+
+[Enter the live app →](https://3dp-agent.vercel.app)
 
 <br />
 
