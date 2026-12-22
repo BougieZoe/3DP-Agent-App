@@ -65,17 +65,17 @@
 
 ## See it work
 
-One model. Analysed, reviewed from four sides, fixed, and re-measured.
+One model. Analysed, reviewed from five sides, fixed, and re-measured.
 
 <br />
 
 <div align="center">
 
-<img src="media/flow.webp" width="1000" alt="3DP Agent flow — the verdict catches a 0.50 mm wall, five agents reach consensus, then the live Office floor" />
+<img src="media/flow.webp" width="1000" alt="3DP Agent flow — five agents scan the model, catch the 0.50 mm wall, repair to PASS, then the live Office floor" />
 
 <br />
 
-<sub>Analyse → the agent floor reviews the same model from four sides.</sub>
+<sub>Analyse → the agent floor reviews the same model from five sides.</sub>
 
 <br />
 <br />
@@ -84,7 +84,7 @@ One model. Analysed, reviewed from four sides, fixed, and re-measured.
 
 <br />
 
-<sub>▶ Click for the full showcase film (1080p, 36s).</sub>
+<sub>▶ Click for the full showcase film (1080p, 23s).</sub>
 
 </div>
 
