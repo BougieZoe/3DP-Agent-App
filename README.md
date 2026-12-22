@@ -184,42 +184,6 @@ Most tools stop at *“something is wrong.”* 3DP Agent closes the loop.
 
 ---
 
-## Why it feels different
-
-**The verdict comes first.**
-Not a dashboard of twelve panels — a single answer, with a drill-down for people who want to argue with it. The gate is a hard-block check, so it says `BLOCKED` and lists the arithmetic instead of printing `0/100`.
-
-<br />
-
-**Every claim carries its measurement.**
-Wall numbers come from ray-cast sampling. Causality shows `HIGH · 25 markers` rather than a fabricated `100%`. Where a number is a rule weight and not a probability, it is presented as a band.
-
-<br />
-
-**Fixes are measured, not promised.**
-A thickening that regresses the wall is **discarded**, recorded as `discarded` with its measured value, and the original is kept. A change is only committed when a second analysis proves it improved something.
-
-<br />
-
----
-
-## A team, not a single opinion
-
-Four specialists. One model. Independent reviews, reconciled into one weighted verdict — disagreements kept visible, never averaged away.
-
-<br />
-
-| &nbsp; | Agent | Responsibility |
-|:---:|---|---|
-| **01** | **Geometry analyst** | Topology, manifoldness, wall distribution |
-| **02** | **Printability scorer** | Manufacturing readiness for the chosen process |
-| **03** | **Failure predictor** | Where and why this print fails first |
-| **04** | **Optimization advisor** | The cheapest change that removes the risk |
-
-<br />
-
----
-
 ## Three workspaces, one pipeline
 
 | Workspace | Input | Outcome |
@@ -262,91 +226,6 @@ flowchart LR
 
 ---
 
-## FAQ
-
-<details>
-<summary><strong>Which files can I check?</strong></summary>
-
-<br />
-
-STL, STEP and 3MF in ANALYZE. CAD builds parametric models from natural language. MESH generates and repairs meshes from text or files.
-
-</details>
-
-<details>
-<summary><strong>Is the score a guess?</strong></summary>
-
-<br />
-
-No. The gate is a hard-block check with listed arithmetic, wall numbers come from ray-cast sampling, and causality is shown as a band with markers — never a fabricated percentage.
-
-</details>
-
-<details>
-<summary><strong>What if a fix makes things worse?</strong></summary>
-
-<br />
-
-It is discarded, recorded with its measured value, and your original is kept. A change only counts when a second analysis proves it improved something.
-
-</details>
-
-<details>
-<summary><strong>Do I need to install anything?</strong></summary>
-
-<br />
-
-No — the [live app](https://3dp-agent.vercel.app) runs in your browser. Start free; credit packs and Pro are there when you need more.
-
-</details>
-
-<br />
-
----
-
-## Pricing
-
-| Start free | Credit packs | Pro |
-|:---:|:---:|:---:|
-| Open the live app and<br />check your first model. | More analyses,<br />when you need more. | The Pro plan,<br />available in-app. |
-
-<br />
-
-<div align="center">
-
-[**Start free in the live app →**](https://3dp-agent.vercel.app)
-
-</div>
-
-<br />
-
----
-
-<div align="center">
-
-<br />
-
-# Know before you print.
-
-**Your next model is one upload away from a verdict.**
-
-<br />
-
-[![Try the live app](https://img.shields.io/badge/TRY_THE_LIVE_APP-%E2%86%92-66ccff?style=for-the-badge&labelColor=04070a)](https://3dp-agent.vercel.app)
-
-<br />
-<br />
-
-<sub>If 3DP Agent saves you a failed print, give it a ⭐ star.<br />Questions, feedback, or a model that surprised you — open an issue in this repository.</sub>
-
-<br />
-
-</div>
-
----
-
----
-
 ## Engineering notes
 
 **Analysis** runs in a Web Worker with a confidence gate; results are
@@ -365,7 +244,7 @@ guarantees a wall gain:
 | 20,376 | 5.9 s | bbox +0.300 mm |
 
 Both invariants are checked by `scripts/verify-bridge-thicken.py`; the design and
-the HTTP contract live in [docs/bridge-thicken.md](docs/bridge-thicken.md).
+the HTTP contract live in docs/bridge-thicken.md.
 
 **Bridge endpoints** (dev, proxied to `:3001`):
 
@@ -447,7 +326,7 @@ This project is proprietary software. **3DP Agent™** and its original source c
 UI design, documentation, assets, prompts, workflows, and 3D-processing logic are
 owned by Zoe. All rights reserved. No copying, redistribution, modification, or
 derivative works without prior written permission. Third-party libraries remain
-subject to their respective licenses — see [COPYRIGHT.md](COPYRIGHT.md).
+subject to their respective licenses — see COPYRIGHT.md.
 
 <br />
 
@@ -458,14 +337,6 @@ subject to their respective licenses — see [COPYRIGHT.md](COPYRIGHT.md).
 </div>
 
 ---
-
-## Legal
-
-This project is proprietary software. **3DP Agent™** and its original source code,
-UI design, documentation, assets, prompts, workflows, and 3D-processing logic are
-owned by Zoe. All rights reserved. No copying, redistribution, modification, or
-derivative works without prior written permission. Third-party libraries remain
-subject to their respective licenses.
 
 <br />
 
