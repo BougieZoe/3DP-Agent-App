@@ -80,7 +80,7 @@ One model. Analysed, reviewed from five sides, fixed, and re-measured.
 <br />
 <br />
 
-<a href="media/showcase.mp4"><img src="media/film.webp" width="1000" alt="3DP Agent showcase film preview — click to watch the full 23-second 1080p film" /></a>
+<a href="media/showcase.mp4"><img src="media/film-v11.webp" width="1000" alt="3DP Agent showcase film preview — click to watch the full 23-second 1080p film" /></a>
 
 <br />
 
