@@ -1,0 +1,39 @@
+{
+  "name": "3dp-agent-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for 3DP Agent: AI printability analysis, measured verdicts and model repair for additive manufacturing.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "3dp-agent-mcp": "src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "3d-printing",
+    "additive-manufacturing",
+    "printability",
+    "stl",
+    "mesh-repair"
+  ],
+  "homepage": "https://3dp-agent.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BougieZoe/3DP-Agent-App.git",
+    "directory": "mcp"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.8"
+  }
+}
