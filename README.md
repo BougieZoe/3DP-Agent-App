@@ -320,6 +320,31 @@ anyone who has ever asked *"will this actually print?"*
 
 <br />
 
+## MCP Server
+
+3DP Agent is also available as a Model Context Protocol (MCP) server, built with `@modelcontextprotocol/sdk` and communicating over stdio. Run it with `npx 3dp-agent-mcp`, or add it to an MCP client:
+
+```json
+{
+  "mcpServers": {
+    "3dp-agent": {
+      "command": "npx",
+      "args": ["3dp-agent-mcp"]
+    }
+  }
+}
+```
+
+Tools:
+
+- `analyze_printability`
+- `repair_model`
+- `printability_health`
+
+Source: [`mcp/src/index.js`](mcp/src/index.js) · MCP Registry: `io.github.BougieZoe/3dp-agent` · DOI: [10.5281/zenodo.25616684](https://doi.org/10.5281/zenodo.25616684)
+
+<br />
+
 ## Legal
 
 This project is proprietary software. **3DP Agent™** and its original source code,
@@ -327,6 +352,8 @@ UI design, documentation, assets, prompts, workflows, and 3D-processing logic ar
 owned by Zoe. All rights reserved. No copying, redistribution, modification, or
 derivative works without prior written permission. Third-party libraries remain
 subject to their respective licenses — see COPYRIGHT.md.
+
+The MIT license in this repository applies only to the MCP wrapper in `mcp/` and the `3dp-agent-mcp` npm package. The hosted 3DP Agent engine and web app are proprietary, and no engine source code is included in this repository.
 
 <br />
 
