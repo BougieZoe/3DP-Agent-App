@@ -14,7 +14,10 @@
   "files": [
     "src",
     "README.md",
-    "server.json"
+    "AGENTS.md",
+    "skills",
+    "server.json",
+    "LICENSE"
   ],
   "homepage": "https://3dp-agent.vercel.app",
   "keywords": [
@@ -25,16 +28,16 @@
     "additive-manufacturing"
   ],
   "license": "MIT",
+  "mcpName": "io.github.BougieZoe/3dp-agent",
   "name": "3dp-agent-mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/BougieZoe/3DP-Agent-App"
+    "url": "git+https://github.com/BougieZoe/3DP-Agent-App.git"
   },
   "scripts": {
     "start": "node src/index.js",
     "test": "node test/smoke.mjs"
   },
   "type": "module",
-  "version": "0.2.0",
-  "mcpName": "io.github.BougieZoe/3dp-agent"
+  "version": "0.2.0"
 }

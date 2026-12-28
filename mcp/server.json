@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Printability judgment: PASS/BLOCKED/abstain. Synthetic benchmark 99/100, 18 abstentions.",
+  "name": "io.github.BougieZoe/3dp-agent",
+  "packages": [
+    {
+      "environmentVariables": [
+        {
+          "default": "https://3dp-agent.vercel.app",
+          "description": "API base URL",
+          "isRequired": false,
+          "name": "OFFICE_API_BASE"
+        },
+        {
+          "description": "Optional bearer token for metered jobs",
+          "isRequired": false,
+          "isSecret": true,
+          "name": "OFFICE_API_TOKEN"
+        }
+      ],
+      "identifier": "3dp-agent-mcp",
+      "registryType": "npm",
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "0.2.0"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/BougieZoe/3DP-Agent-App"
+  },
+  "version": "0.2.0"
+}
