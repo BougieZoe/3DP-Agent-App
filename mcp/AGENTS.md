@@ -29,7 +29,7 @@ Judges whether an STL model will print successfully BEFORE printing. Returns PAS
 1. Judge from the STL file, never from a text description alone.
 2. Disclose every assumed context field (printer, material, orientation, support policy). A reference-scope PASS is not unconditional.
 3. Never override an ABSTAIN with your own guess. Relay what evidence would resolve it.
-4. Evidence basis: 100 synthetic benchmark cases (99/100, false PASS 0, 18 abstentions, DOI 10.5281/zenodo.25616684) — self-consistency, not real-world manufacturing accuracy. Real outcomes tracked separately via `report_outcome`.
+4. Evidence basis: 100 synthetic benchmark cases (99/100, false PASS 0, 18 abstentions, DOI 10.5281/zenodo.25785094) — self-consistency, not real-world manufacturing accuracy. Real outcomes tracked separately via `report_outcome`.
 5. After the user prints, ask the outcome and report it. Each report converts synthetic claims into field evidence.
 
 ## Skills

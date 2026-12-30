@@ -13,4 +13,4 @@ description: Judge whether an STL model will print successfully before printing.
 3. Ask for printer, material, orientation, and support policy if known. If unknown, say so in the report: a verdict under reference settings must disclose every assumed field.
 4. Present the verdict with its evidence and judgment_id. Keep the judgment_id for outcome reporting.
 5. Never present a reference-scope PASS as unconditional. Never invent measurements the tools did not return.
-6. Evidence basis reminder: the public benchmark is synthetic (DOI 10.5281/zenodo.25616684); do not claim real-world accuracy from it.
+6. Evidence basis reminder: the public benchmark is synthetic (DOI 10.5281/zenodo.25785094); do not claim real-world accuracy from it.

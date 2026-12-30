@@ -10,7 +10,7 @@ Verdicts are PASS / BLOCKED / honest abstention, with measured evidence
 false PASS 0, 18 abstentions — self-consistency on synthetic cases, not
 real-world manufacturing accuracy. Real print outcomes are tracked
 separately via `report_outcome`. Reproducible, DOI
-[10.5281/zenodo.25616684](https://doi.org/10.5281/zenodo.25616684).
+[10.5281/zenodo.25785094](https://doi.org/10.5281/zenodo.25785094).
 
 ## Tools
 
