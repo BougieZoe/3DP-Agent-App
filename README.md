@@ -341,7 +341,7 @@ Tools:
 - `repair_model`
 - `printability_health`
 
-Source: [`mcp/src/index.js`](mcp/src/index.js) · MCP Registry: `io.github.BougieZoe/3dp-agent` · DOI: [10.5281/zenodo.25616684](https://doi.org/10.5281/zenodo.25616684)
+Source: [`mcp/src/index.js`](mcp/src/index.js) · MCP Registry: `io.github.BougieZoe/3dp-agent` · DOI: [10.5281/zenodo.25785094](https://doi.org/10.5281/zenodo.25785094)
 
 <br />
 
